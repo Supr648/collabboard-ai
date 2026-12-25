@@ -310,11 +310,9 @@ npm run dev
 ```
 
 The application will be live at:
-- **Client**: [http://localhost:5173](http://localhost:5173)
-- **Backend API**: [http://localhost:5000](http://localhost:5000)
-- **Health Check**: [http://localhost:5000/api/health](http://localhost:5000/api/health)
 
----
+
+---https://collabboard-ai.onrender.com
 
 ## 🧪 Automated Verification & Test Suites
 
